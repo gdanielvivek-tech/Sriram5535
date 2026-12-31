@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=27&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=950&height=65&lines=HI%2C+I'M+SRUNGAVRUKSHAM+MOHAN+SRIRAM;ASPIRING+SOFTWARE+DEVELOPER;FULL-STACK+DEVELOPMENT+ENTHUSIAST" alt="Animated Introduction"/>
 
-<h3>💻 Aspiring Software Developer | BCA Student</h3>
+<h3> Aspiring Software Developer | BCA Student</h3>
 
 <p>Building ideas into applications through code, creativity and continuous learning.</p>
 
@@ -14,32 +14,32 @@
 
 </div>
 
-## 🚀 About Me
+##  About Me
 
-- 💻 Interested in software development and building practical applications.
-- 🌱 Currently exploring Full-Stack Development and Cloud Computing.
-- 👨‍💻 Programming with Java and Python.
-- 🌐 Developing web applications using HTML, CSS, and React.
-- 🤖 Interested in AI-powered applications and innovative solutions.
-- 🎯 Continuously improving my technical and problem-solving skills.
-- 🤝 Open to learning, collaboration, and new opportunities.
+-  Interested in software development and building practical applications.
+-  Currently exploring Full-Stack Development and Cloud Computing.
+-  Programming with Java and Python.
+-  Developing web applications using HTML, CSS, and React.
+-  Interested in AI-powered applications and innovative solutions.
+-  Continuously improving my technical and problem-solving skills.
+-  Open to learning, collaboration, and new opportunities.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
-### 💻 Programming Languages
+###  Programming Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### 🌐 Web Development
+###  Web Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### ⚙️ Development Tools
+###  Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -47,9 +47,9 @@
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
-### 🌦️ Weather Dashboard
+###  Weather Dashboard
 
 A web-based weather application designed to display weather information through an interactive interface.
 
@@ -61,7 +61,7 @@ A web-based weather application designed to display weather information through 
 
 🔗 [View Project](https://github.com/Sriram5535)
 
-### 🤖 AI Chatbot
+###  AI Chatbot
 
 An AI-powered chatbot project focused on interactive conversations and intelligent responses.
 
@@ -75,7 +75,7 @@ An AI-powered chatbot project focused on interactive conversations and intellige
 
 ---
 
-## 🌱 Currently Exploring
+##  Currently Exploring
 
 - Advanced React Development
 - Full-Stack Development
@@ -86,7 +86,7 @@ An AI-powered chatbot project focused on interactive conversations and intellige
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sriram5535&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -98,15 +98,15 @@ An AI-powered chatbot project focused on interactive conversations and intellige
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
-📧 **Email:** [mohansriram55@gmail.com](mailto:mohansriram55@gmail.com)
+**Email:** [mohansriram55@gmail.com](mailto:mohansriram55@gmail.com)
 
-🐙 **GitHub:** [@Sriram5535](https://github.com/Sriram5535)
+**GitHub:** [@Sriram5535](https://github.com/Sriram5535)
 
 ---
 
-### 💡 Developer Quote
+###  Developer Quote
 
 "Great things are built one line of code at a time."
 
